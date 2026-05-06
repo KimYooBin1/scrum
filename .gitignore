@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+vitest.config.js
+vitest.config.d.ts
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+local-inputs/
+*.local.md
+
+# Source PDF and large local references
+*.pdf
+*.PDF
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
